@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>[WEBSITE DOMAIN]/</loc></url>
-  <url><loc>[WEBSITE DOMAIN]/about</loc></url>
-  <url><loc>[WEBSITE DOMAIN]/services</loc></url>
-  <url><loc>[WEBSITE DOMAIN]/final-year-projects</loc></url>
-  <url><loc>[WEBSITE DOMAIN]/gallery</loc></url>
-  <url><loc>[WEBSITE DOMAIN]/testimonials</loc></url>
-  <url><loc>[WEBSITE DOMAIN]/contact</loc></url>
-  <url><loc>[WEBSITE DOMAIN]/privacy-policy</loc></url>
+  <url><loc>https://thssystems.in/</loc></url>
+  <url><loc>https://thssystems.in/about</loc></url>
+  <url><loc>https://thssystems.in/services</loc></url>
+  <url><loc>https://thssystems.in/final-year-projects</loc></url>
+  <url><loc>https://thssystems.in/gallery</loc></url>
+  <url><loc>https://thssystems.in/testimonials</loc></url>
+  <url><loc>https://thssystems.in/contact</loc></url>
+  <url><loc>https://thssystems.in/privacy-policy</loc></url>
 </urlset>
